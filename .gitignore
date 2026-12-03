@@ -8,7 +8,7 @@
 # Production build output
 /build/
 /dist/
-
+/docs/
 # Environment files
 .env*
 !.env.example
