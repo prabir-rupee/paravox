@@ -5,13 +5,13 @@ Working checklist for `IMPLEMENTATION_PLAN.md`. Follow the rules in `AGENTS.md`.
 **Marks:** `[ ]` to do · `[/]` in progress · `[x]` done and tested · `[!]` blocked (add the reason)
 **(Owner)** means you must do it yourself; the agent should ask and wait.
 
-**Current phase:** 1 · **Next task:** T1.01
+**Current phase:** 1 · **Next task:** T1.03
 
 ---
 
 ## Phase 1: Foundation
 
-- [!] T1.01 (Owner) Create private GitHub repo; add PRD as `docs/PRD.md` (local PRD moved; remote verification/push blocked: GitHub CLI is not authenticated and this workspace is not a Git checkout)
+- [x] T1.01 (Owner) Create GitHub repo; add PRD as `docs/PRD.md` (owner-approved exception: repo remains public during development; owner will make it private after project completion)
 - [x] T1.02 (Owner) Create Vercel and Supabase accounts and projects (owner-confirmed)
 - [ ] T1.03 Create Next.js 16 app with strict TypeScript and Tailwind
 - [ ] T1.04 Set up lint, Vitest, Playwright and npm scripts

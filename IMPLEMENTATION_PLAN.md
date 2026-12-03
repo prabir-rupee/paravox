@@ -48,7 +48,7 @@ Re-check these against official docs at the start of the phase that depends on t
 | A8 | Settings saved in the dashboard override environment defaults (email, report time, AI provider and model). Passwords are environment only. | Satisfies both PRD 13.4/14.1 and section 3. |
 | A9 | API keys entered in the dashboard are encrypted with a separate `SETTINGS_ENCRYPTION_KEY`. | Keeps vault data and service keys independent. |
 | A10 | The owner photograph is served from a protected route, **not** from `public/`. | Anything in `public/` is visible without login. |
-| A11 | The GitHub repository is private. | Reduces exposure of configuration and structure. |
+| A11 | The GitHub repository will be private before project completion. It remains public during development by explicit owner approval. | The owner will change visibility before release. |
 
 ---
 
