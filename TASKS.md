@@ -5,7 +5,7 @@ Working checklist for `IMPLEMENTATION_PLAN.md`. Follow the rules in `AGENTS.md`.
 **Marks:** `[ ]` to do · `[/]` in progress · `[x]` done and tested · `[!]` blocked (add the reason)
 **(Owner)** means you must do it yourself; the agent should ask and wait.
 
-**Current phase:** 1 · **Next task:** T1.13
+**Current phase:** 3 · **Next task:** T3.01
 
 ---
 
@@ -24,23 +24,22 @@ Working checklist for `IMPLEMENTATION_PLAN.md`. Follow the rules in `AGENTS.md`.
 - [x] T1.11 Spike: private Blob upload, viewing and video seeking
 - [x] T1.12 (Owner) Create Google Cloud project and OAuth client
 - [x] T1.13 Spike: resumable browser upload to Drive
-- [ ] T1.14 Deploy blank app to Vercel
+- [x] T1.14 Deploy blank app to Vercel
 
 **Gate:** app deploys, CI passes, both spikes work or have a documented alternative.
 
 ## Phase 2: Authentication
-i deplo 
-- [ ] T2.01 (Owner) Set `FIRST_PASSWORD`, `SECOND_PASSWORD`, `SESSION_SECRET`
-- [ ] T2.02 Migration: `sessions`, `login_attempts`, `security_events`
-- [ ] T2.03 First password screen and server check
-- [ ] T2.04 Second password screen, reachable only after step 1
-- [ ] T2.05 Secure session cookie, expiry and logout
-- [ ] T2.06 Password fingerprint and session revocation
-- [ ] T2.07 Rate limiting and lockout
-- [ ] T2.08 `requireSession()` and `src/proxy.ts`
-- [ ] T2.09 (Owner) Provide welcome photograph
-- [ ] T2.10 Access Granted animation and welcome screen
-- [ ] T2.11 Authentication tests
+- [x] T2.01 (Owner) Set `FIRST_PASSWORD`, `SECOND_PASSWORD`, `SESSION_SECRET`
+- [x] T2.02 Migration: `sessions`, `login_attempts`, `security_events`
+- [x] T2.03 First password screen and server check
+- [x] T2.04 Second password screen, reachable only after step 1
+- [x] T2.05 Secure session cookie, expiry and logout
+- [x] T2.06 Password fingerprint and session revocation
+- [x] T2.07 Rate limiting and lockout
+- [x] T2.08 `requireSession()` and `src/proxy.ts`
+- [x] T2.09 (Owner) Provide welcome photograph
+- [x] T2.10 Access Granted animation and welcome screen
+- [x] T2.11 Authentication tests
 
 **Gate:** no bypass is possible and changing either password signs out old sessions.
 

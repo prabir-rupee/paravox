@@ -24,3 +24,90 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.welcome-screen {
+  align-items: center;
+  background: #020617;
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: center;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 3rem 1.5rem;
+  position: relative;
+}
+
+.welcome-screen::before {
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.16), transparent 68%);
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+}
+
+.access-granted,
+.welcome-screen__photo-frame {
+  position: relative;
+  z-index: 1;
+}
+
+.access-granted {
+  animation: access-rise 700ms ease-out both;
+  max-width: 42rem;
+  text-align: center;
+}
+
+.access-granted__eyebrow {
+  color: #67e8f9;
+  font-size: 0.75rem;
+  letter-spacing: 0.35em;
+  margin: 0 0 0.75rem;
+}
+
+.access-granted__title {
+  color: #f8fafc;
+  font-size: clamp(2.25rem, 8vw, 5rem);
+  letter-spacing: 0.08em;
+  line-height: 1;
+  margin: 0;
+  text-shadow: 0 0 24px rgba(34, 211, 238, 0.75);
+}
+
+.access-granted__message {
+  color: #cbd5e1;
+  font-size: 1.1rem;
+  margin: 1rem 0 0;
+}
+
+.welcome-screen__photo-frame {
+  animation: photo-reveal 900ms 250ms ease-out both;
+  border: 1px solid rgba(103, 232, 249, 0.7);
+  box-shadow: 0 0 35px rgba(34, 211, 238, 0.2);
+  max-width: min(90vw, 28rem);
+  overflow: hidden;
+}
+
+.welcome-screen__photo {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+@keyframes access-rise {
+  from { opacity: 0; transform: translateY(1rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes photo-reveal {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .access-granted,
+  .welcome-screen__photo-frame {
+    animation: none;
+  }
+}

@@ -1,7 +1,7 @@
 # PARAVOX progress
 
 **Last updated:** 2026-12-03
-**Current phase:** 1 — Foundation
+**Current phase:** 2 — Authentication
 **Status:** In progress
 
 ## Completed
@@ -15,6 +15,21 @@
 - T1.12: owner-provided Google OAuth client configuration is present locally.
 - T1.13: Google Drive resumable upload using a refresh token, chunked transfer,
   metadata verification, and cleanup.
+- T1.14: blank app deployed and verified at https://paravox.vercel.app/.
+- T2.01: owner configured the two passwords and session secret locally.
+- T2.02: authentication tables, constraints, indexes, and server-only RLS migration.
+- T2.03: first password screen with server-side constant-time verification.
+- T2.04: second password gate protected by a signed, short-lived step-one cookie.
+- T2.05: database-backed sessions with hashed tokens, strict cookies, expiry,
+  idle timeout, revocation, and logout.
+- T2.06: password configuration fingerprint validation and bulk session revocation.
+- T2.07: database-backed rolling-window rate limiting, advisory-lock serialization,
+  progressive lockout, and fail-closed login checks.
+- T2.08: authoritative `requireSession()` guard and early Next.js proxy redirects.
+- T2.09: owner welcome photograph received and moved to non-public storage.
+- T2.10: protected welcome screen, reduced-motion Access Granted animation, and
+  authenticated no-store owner photo route.
+- T2.11: authentication unit and cross-browser Playwright coverage.
 
 ## Verification
 
@@ -30,15 +45,13 @@ npm run test:e2e
 ```
 
 The Playwright smoke test passes in Chromium, Firefox, and WebKit. Unit tests
-currently cover the environment validator and server-only Supabase client
-boundary. No production data or secrets were used.
+cover the environment validator, server-only Supabase client boundary, and
+authentication migration contract. No production data or secrets were used.
 
-## Remaining Phase 1 work
+## Current phase
 
 - T1.11 is complete. The result and delivery recommendation are documented in `docs/BLOB_SPIKE.md`.
 - T1.12 is complete. The OAuth client variables are configured locally; their values are never logged.
 - T1.13 is complete. The result and delivery recommendation are documented in `docs/DRIVE_SPIKE.md`.
-- T1.14: owner must authorize deployment of the blank app to Vercel.
 
-Phase 1 is not complete until the remaining provider spikes succeed or have a
-documented alternative and the blank app is deployed.
+Phase 2 is complete. Phase 3 is next: HUD design system and dashboard shell.
