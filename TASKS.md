@@ -5,7 +5,7 @@ Working checklist for `IMPLEMENTATION_PLAN.md`. Follow the rules in `AGENTS.md`.
 **Marks:** `[ ]` to do · `[/]` in progress · `[x]` done and tested · `[!]` blocked (add the reason)
 **(Owner)** means you must do it yourself; the agent should ask and wait.
 
-**Current phase:** 3 · **Next task:** T3.01
+**Current phase:** 3 · **Next task:** T3.02
 
 ---
 
@@ -45,7 +45,7 @@ Working checklist for `IMPLEMENTATION_PLAN.md`. Follow the rules in `AGENTS.md`.
 
 ## Phase 3: Dashboard
 
-- [ ] T3.01 HUD theme tokens and typography
+- [x] T3.01 HUD theme tokens and typography
 - [ ] T3.02 Shared components: card, button, dialog, progress, toast, empty state
 - [ ] T3.03 Navigation for the nine sections
 - [ ] T3.04 Date, time and system status

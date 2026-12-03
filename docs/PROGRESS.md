@@ -1,7 +1,7 @@
 # PARAVOX progress
 
 **Last updated:** 2026-12-03
-**Current phase:** 2 — Authentication
+**Current phase:** 3 — Dashboard
 **Status:** In progress
 
 ## Completed
@@ -30,6 +30,8 @@
 - T2.10: protected welcome screen, reduced-motion Access Granted animation, and
   authenticated no-store owner photo route.
 - T2.11: authentication unit and cross-browser Playwright coverage.
+- T3.01: HUD theme tokens, typography roles, focus treatment, and reduced-motion
+  baseline applied to the existing app surfaces.
 
 ## Verification
 
@@ -54,4 +56,5 @@ authentication migration contract. No production data or secrets were used.
 - T1.12 is complete. The OAuth client variables are configured locally; their values are never logged.
 - T1.13 is complete. The result and delivery recommendation are documented in `docs/DRIVE_SPIKE.md`.
 
-Phase 2 is complete. Phase 3 is next: HUD design system and dashboard shell.
+Phase 2 is complete. T3.01 is complete. The next task is T3.02: shared dashboard
+components.

@@ -52,7 +52,7 @@ export function PasswordStepForm({ step }: PasswordStepFormProps) {
         onChange={(event) => setPassword(event.target.value)}
         required
         maxLength={512}
-        className="rounded border border-cyan-500/50 bg-black px-4 py-3 text-white outline-none focus:border-cyan-300"
+        className="rounded border border-cyan-500/50 bg-black px-4 py-3 text-white outline-none transition focus:border-cyan-300"
       />
       {error ? <p role="alert" className="text-sm text-orange-300">{error}</p> : null}
       <button
