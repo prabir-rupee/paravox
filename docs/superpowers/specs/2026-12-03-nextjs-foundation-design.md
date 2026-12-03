@@ -1,6 +1,6 @@
 # T1.03: Next.js foundation
 
-**Status:** Approved design; awaiting owner review
+**Status:** Owner-approved
 **Date:** 2026-12-03
 
 ## Goal
