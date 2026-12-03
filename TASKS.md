@@ -5,7 +5,7 @@ Working checklist for `IMPLEMENTATION_PLAN.md`. Follow the rules in `AGENTS.md`.
 **Marks:** `[ ]` to do · `[/]` in progress · `[x]` done and tested · `[!]` blocked (add the reason)
 **(Owner)** means you must do it yourself; the agent should ask and wait.
 
-**Current phase:** 1 · **Next task:** T1.03
+**Current phase:** 1 · **Next task:** T1.05
 
 ---
 
@@ -13,10 +13,10 @@ Working checklist for `IMPLEMENTATION_PLAN.md`. Follow the rules in `AGENTS.md`.
 
 - [x] T1.01 (Owner) Create GitHub repo; add PRD as `docs/PRD.md` (owner-approved exception: repo remains public during development; owner will make it private after project completion)
 - [x] T1.02 (Owner) Create Vercel and Supabase accounts and projects (owner-confirmed)
-- [ ] T1.03 Create Next.js 16 app with strict TypeScript and Tailwind
-- [ ] T1.04 Set up lint, Vitest, Playwright and npm scripts
+- [x] T1.03 Create Next.js 16 app with strict TypeScript and Tailwind
+- [x] T1.04 Set up lint, Vitest, Playwright and npm scripts
 - [ ] T1.05 Create folder structure from the plan
-- [ ] T1.06 Add `.env.example` and `.gitignore`
+- [x] T1.06 Add `.env.example` and `.gitignore`
 - [ ] T1.07 Build `lib/env.ts` validation
 - [ ] T1.08 Set up Supabase client (server only) and migrations
 - [ ] T1.09 Add CI: typecheck, lint, test, build, audit
