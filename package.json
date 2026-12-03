@@ -2,6 +2,9 @@
   "name": "paravox",
   "version": "0.1.0",
   "private": true,
+  "overrides": {
+    "zod": "^4.6.7"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,12 +12,19 @@
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "audit": "npm audit --audit-level=high",
+    "spike:blob": "node scripts/blob-spike.mjs",
+    "spike:drive": "node scripts/drive-spike.mjs"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "@vercel/blob": "^2.9.0",
     "next": "16.5.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",

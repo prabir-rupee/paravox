@@ -5,7 +5,7 @@ Working checklist for `IMPLEMENTATION_PLAN.md`. Follow the rules in `AGENTS.md`.
 **Marks:** `[ ]` to do · `[/]` in progress · `[x]` done and tested · `[!]` blocked (add the reason)
 **(Owner)** means you must do it yourself; the agent should ask and wait.
 
-**Current phase:** 1 · **Next task:** T1.05
+**Current phase:** 1 · **Next task:** T1.13
 
 ---
 
@@ -15,21 +15,21 @@ Working checklist for `IMPLEMENTATION_PLAN.md`. Follow the rules in `AGENTS.md`.
 - [x] T1.02 (Owner) Create Vercel and Supabase accounts and projects (owner-confirmed)
 - [x] T1.03 Create Next.js 16 app with strict TypeScript and Tailwind
 - [x] T1.04 Set up lint, Vitest, Playwright and npm scripts
-- [ ] T1.05 Create folder structure from the plan
+- [x] T1.05 Create folder structure from the plan
 - [x] T1.06 Add `.env.example` and `.gitignore`
-- [ ] T1.07 Build `lib/env.ts` validation
-- [ ] T1.08 Set up Supabase client (server only) and migrations
-- [ ] T1.09 Add CI: typecheck, lint, test, build, audit
-- [ ] T1.10 Create `docs/PROGRESS.md`
-- [ ] T1.11 Spike: private Blob upload, viewing and video seeking
-- [ ] T1.12 (Owner) Create Google Cloud project and OAuth client
-- [ ] T1.13 Spike: resumable browser upload to Drive
+- [x] T1.07 Build `lib/env.ts` validation
+- [x] T1.08 Set up Supabase client (server only) and migrations
+- [x] T1.09 Add CI: typecheck, lint, test, build, audit
+- [x] T1.10 Create `docs/PROGRESS.md`
+- [x] T1.11 Spike: private Blob upload, viewing and video seeking
+- [x] T1.12 (Owner) Create Google Cloud project and OAuth client
+- [x] T1.13 Spike: resumable browser upload to Drive
 - [ ] T1.14 Deploy blank app to Vercel
 
 **Gate:** app deploys, CI passes, both spikes work or have a documented alternative.
 
 ## Phase 2: Authentication
-
+i deplo 
 - [ ] T2.01 (Owner) Set `FIRST_PASSWORD`, `SECOND_PASSWORD`, `SESSION_SECRET`
 - [ ] T2.02 Migration: `sessions`, `login_attempts`, `security_events`
 - [ ] T2.03 First password screen and server check
